@@ -9,6 +9,11 @@ Spark MLlib Deep Learning工具箱，是根据现有深度学习教程《UFLDL�
 3、实例
 
 第二章Deep Belief Nets(DBNs)
+1、源码
+
+2、源码解析
+
+3、实例
 
 第三章Convolution Neural Network(CNN)
 
